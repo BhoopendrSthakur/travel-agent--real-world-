@@ -1,0 +1,10 @@
+# Add your Python dependencies here
+streamlit
+python-dotenv
+serpapi
+langchain
+langchain-google-genai
+serpapi
+langchain
+langchain_community
+langchain_google_genai
